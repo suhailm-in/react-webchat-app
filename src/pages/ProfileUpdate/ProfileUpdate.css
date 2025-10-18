@@ -1,0 +1,110 @@
+.profile {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: #e2e8f0;
+}
+
+.profile-container {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  backdrop-filter: blur(20px);
+  /* box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3); */
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.profile-container h3 {
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.avatar-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #a0aec0;
+  transition: color 0.3s ease;
+}
+
+.avatar-upload:hover {
+  color: #fff;
+}
+
+.avatar-preview {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #077eff;
+  box-shadow: 0 0 10px rgba(7, 126, 255, 0.4);
+}
+
+.profile input,
+.profile textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.profile input:focus,
+.profile textarea:focus {
+  border-color: #077eff;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.profile input::placeholder,
+.profile textarea::placeholder {
+  color: #94a3b8;
+  opacity: 0.8;
+}
+
+.profile form button {
+  margin-top: 20px;
+  width: 100%;
+  border: none;
+  color: white;
+  background: linear-gradient(90deg, #077eff, #3b82f6);
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(59, 130, 246, 0.4);
+}
+
+@media (max-width: 668px) {
+  .profile {
+    padding: 0;
+  }
+
+  .profile-container {
+    padding: 25px;
+    border-radius: 0;
+    width: 100vw;
+  }
+
+  .avatar-preview {
+    width: 80px;
+    height: 80px;
+  }
+}

@@ -1,0 +1,185 @@
+.ls {
+  background: #0a1128;
+  color: #e2e8f0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 480px;
+  border-right: 1px solid #1e293b;
+  transition: 0.3s ease;
+}
+
+.ls-top {
+  padding: 20px;
+  flex-shrink: 0;
+}
+
+.ls-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ls-nav .logo {
+  max-width: 130px;
+}
+
+.ls-nav .menu {
+  position: relative;
+}
+
+.ls-nav .menu img {
+  max-height: 20px;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.3s ease;
+}
+
+.ls-nav .menu img:hover {
+  opacity: 1;
+}
+
+.logo_div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo_div img.logo {
+  width: 34px;
+}
+
+.logo_div h1 {
+  font-size: 24px;
+}
+
+.menu .sub-menu {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  width: 140px;
+  padding: 15px;
+  border-radius: 12px;
+  background-color: #1e293b;
+  color: #fff;
+  display: none;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  font-size: 14px;
+}
+
+.menu:hover .sub-menu {
+  display: block;
+}
+
+.sub-menu hr {
+  border: none;
+  height: 1px;
+  background: #475569;
+  margin: 8px 0;
+}
+
+.sub-menu p {
+  cursor: pointer;
+  padding: 6px 0;
+}
+
+.ls-search {
+  background-color: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  margin-top: 20px;
+  transition: 0.3s ease;
+}
+
+.ls-search:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.ls-search img {
+  width: 16px;
+}
+
+.ls-search input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e2e8f0;
+  font-size: 13px;
+  width: 100%;
+}
+
+.ls-search input::placeholder {
+  color: #94a3b8;
+}
+
+.ls-list {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  flex-grow: 1;
+  margin-top: 20px;
+}
+
+.friends {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border-radius: 12px;
+}
+
+.friends:hover {
+  background-color: #1e40af;
+}
+
+.friends img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.friends div {
+  display: flex;
+  flex-direction: column;
+}
+
+.friends p {
+  font-weight: 500;
+  color: #f1f5f9;
+  margin: 0;
+}
+
+.friends span {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.add-user p {
+  font-weight: 500;
+}
+
+.friends.unread img {
+  border: 2px solid #3b82f6;
+}
+
+.friends.unread span {
+  color: #3b82f6;
+}
+
+@media (max-width: 900px) {
+  .ls{
+    width: 380px;
+  }
+}
+
+@media (max-width: 668px) {
+  .ls {
+    width: 100%;
+  }
+}

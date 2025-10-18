@@ -1,0 +1,255 @@
+.chat-box {
+  height: 100vh;
+  width: 100vw;
+  background-color: #f9fafc;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* ─── Chat Header ──────────────────────────── */
+.chat-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  z-index: 2;
+}
+
+.chat-user img:first-child {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.chat-user img {
+  width: 28px;
+  /* border-radius: 50%;
+  object-fit: cover; */
+}
+
+.chat-user .arrow {
+  display: none;
+  width: 26px;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.2s ease;
+}
+
+.chat-user .arrow:hover {
+  opacity: 1;
+}
+
+.three-dot{
+  cursor: pointer;
+  color: #000;
+}
+
+.chat-menu {
+  position: absolute;
+  top: 55px;
+  right: 16px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 160px;
+  z-index: 10;
+  animation: fadeIn 0.2s ease;
+}
+
+.chat-menu p {
+  margin: 0;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #f8fafc;
+  transition: 0.2s;
+}
+
+.chat-menu p:hover {
+  background: #334155;
+}
+
+.chat-user p {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  font-size: 14px;
+  color: #bdbcbc;
+}
+
+.chat-user p img.dot {
+  width: 10px;
+  height: 10px;
+}
+
+/* ─── Chat Messages Area ───────────────────── */
+.chat-msg {
+  flex: 1;
+  padding: 20px 25px;
+  display: flex;
+  flex-direction: column-reverse;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  background: linear-gradient(to bottom, #f9fafc, #f3f4f6);
+}
+
+.s-msg,
+.r-msg {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.s-msg {
+  align-items: flex-end;
+}
+
+.r-msg {
+  align-items: flex-start;
+}
+
+/* ─── Chat Bubbles ─────────────────────────── */
+.msg {
+  display: inline-block;
+  padding: 10px 14px;
+  max-width: 70%;
+  word-break: break-word;
+  border-radius: 16px;
+  font-size: 14px;
+  line-height: 1.4;
+  background: #3b82f6;
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.s-msg .msg {
+  background: #2563eb;
+  border-radius: 16px 16px 0 16px;
+}
+
+.r-msg .msg {
+  background: #e5e7eb;
+  color: #111827;
+  border-radius: 16px 16px 16px 0;
+}
+
+/* ─── Message Images ───────────────────────── */
+.msg-img {
+  max-width: 250px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ─── Timestamp ────────────────────────────── */
+.time-stamp {
+  font-size: 11px;
+  color: #9ca3af;
+  margin-top: 2px;
+  align-self: flex-end;
+}
+
+/* ─── Chat Input Bar ───────────────────────── */
+.chat-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.03);
+  position: sticky;
+  bottom: 0;
+}
+
+.chat-input input[type="text"] {
+  flex: 1;
+  border: 1px solid #d1d5db;
+  border-radius: 25px;
+  padding: 10px 16px;
+  font-size: 14px;
+  background-color: #f3f4f6;
+  outline: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.chat-input input[type="text"]:focus {
+  border-color: #3b82f6;
+  background: #ffffff;
+}
+
+.chat-input label img {
+  width: 24px;
+  opacity: 0.7;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.chat-input label img:hover {
+  opacity: 1;
+}
+
+.chat-input > img {
+  width: 30px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.chat-input > img:hover {
+  transform: scale(1.1);
+}
+
+/* ─── Welcome Section ─────────────────────── */
+.chat-welcome {
+  height: 100vh;
+  width: 100%;
+  background: #f9fafc;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #6b7280;
+  gap: 10px;
+}
+
+.chat-welcome img {
+  width: 80px;
+  opacity: 0.9;
+}
+
+.chat-welcome p {
+  font-size: 18px;
+  color: #374151;
+  font-weight: 500;
+}
+
+/* ─── Scrollbar Styling ───────────────────── */
+.chat-msg::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-msg::-webkit-scrollbar-thumb {
+  background-color: #d1d5db;
+  border-radius: 4px;
+}
+
+/* ─── Responsive ──────────────────────────── */
+@media (max-width: 668px) {
+  .chat-box {
+    width: 100%;
+  }
+  .chat-user .arrow {
+    display: block;
+    color: #000;
+  }
+}
